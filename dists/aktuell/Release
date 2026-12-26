@@ -1,0 +1,32 @@
+Architectures: amd64 arm64
+Codename: aktuell
+Components: main
+Date: Sat, 26 Dec 2026 12:16:10 +0000
+Description: Ablago – Dokumentenablage
+Label: Ablago
+Origin: Ablago
+Suite: aktuell
+MD5Sum:
+ 9a3c328a452846bad3029b24dcf45fcc             2403 Release
+ da76b9f0da41a9dfa0bdba698a5e77cc             3303 main/binary-amd64/Packages
+ 869bac4ca3e5851cf12339164d56ada3             1170 main/binary-amd64/Packages.gz
+ 0726bd9d30094927c1aa2fe043241e12             3303 main/binary-arm64/Packages
+ e5cbf8fb2fc593a49e0448949727adf6             1167 main/binary-arm64/Packages.gz
+SHA1:
+ 4d9cafbac6387fda4c59ec6c5b7c766c84487574             2403 Release
+ 614153428b1159ae10cb9adb284d272ca90f10cb             3303 main/binary-amd64/Packages
+ 206b42cff816bbac918d007451e0793bea2b1549             1170 main/binary-amd64/Packages.gz
+ b6530b80d28764f77cf6f362e62b6684b92112ce             3303 main/binary-arm64/Packages
+ fc25db6c9f6747db864ed185ad4c80e3c0ac353e             1167 main/binary-arm64/Packages.gz
+SHA256:
+ 5167632e0d59d2bb734d26cc03d3719f8eff9b625f0626c60f409f90313ddaa6             2403 Release
+ b36abdbe920535cedc3d528703ad7d303fa73c8350d230292a22254c1e13e30c             3303 main/binary-amd64/Packages
+ a5cb9e661cd3445114b986775ab568021e1ced3d5222d5fd229e55e4cc24adbb             1170 main/binary-amd64/Packages.gz
+ 24f6654cf05b3d67e296c9e2e79403b3479a36f86e8ba06564ad282906d94fc0             3303 main/binary-arm64/Packages
+ 6fdc197e13429b25f1108052f8d4aaf92eab856c822b165566fef59c5be03fff             1167 main/binary-arm64/Packages.gz
+SHA512:
+ 9de255652b8a4cff841b6f80c4956781dfa44aa6c1145829f7a808f3e97e189dfd4cd3f825b23805b23c16eb4998f7661dd163c437832b599f19fd3cc8dcfa28             2403 Release
+ f4cc311584cba2941c870f9916f0757e061c6f0ec7d47e3f395749a2c196719be529092c0ab7a1410ce466af5b59789875b586f56889526bf1b65c37b3bc51d4             3303 main/binary-amd64/Packages
+ 33b91164c2c751d969cad6172498c975ecb85a61c707c745ac2433ca3c51ea86e4b2d75e460101c9e628fb02c6306634c09ebf5cd98d1cb3998c54dae7fe19e0             1170 main/binary-amd64/Packages.gz
+ 38704c1899d0540c836eb6d7b77ead518b5ef25e7ef44facd2009032e70694120b3c309be03c92b92e397dfcd4f782e8b9d57adcbfab1da887ff5b21874fe1c9             3303 main/binary-arm64/Packages
+ 9e89d67cb29b72468cb6e3a37c5397871d9142a23595ba42f2b0b41c25e7b9c135b1dafe968189394818d2d6c8d71197ee20012179abe3ad8712982f7e047740             1167 main/binary-arm64/Packages.gz

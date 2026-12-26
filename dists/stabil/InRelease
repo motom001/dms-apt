@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stabil
+Components: main
+Date: Sat, 26 Dec 2026 11:07:27 +0000
+Description: Ablago – Dokumentenablage
+Label: Ablago
+Origin: Ablago
+Suite: stabil
+MD5Sum:
+ 575a3797083ec49c2a437b4287e77ed7             2401 Release
+ 24df06702d2091b66ae2488ab483beab             3300 main/binary-amd64/Packages
+ d92c5e383ee2821aff665aab8b3c599a             1174 main/binary-amd64/Packages.gz
+ 7051f88869bf5eb628c2a88d9b6b4ec1             3300 main/binary-arm64/Packages
+ b5533e2aab6d0c70675116b44916b983             1169 main/binary-arm64/Packages.gz
+SHA1:
+ 67fe121fe6bc3ea19bae0a2332d7fb2d81334981             2401 Release
+ 297fceb8f5b92a0466cd2aeb943f405228bfee46             3300 main/binary-amd64/Packages
+ a18a8546aabd9e1bac1c82f58ddb339fbda0f795             1174 main/binary-amd64/Packages.gz
+ 194fa5fae5e56dfa2f3b691b4d3a9bcd6e167140             3300 main/binary-arm64/Packages
+ 4aee253380ed0028b98b04ecd334479f6f1b7028             1169 main/binary-arm64/Packages.gz
+SHA256:
+ 2949ebe749b15963990e00dd3a43bd40faf2e016c23ed1f766c4b32f7986b79e             2401 Release
+ 9ab6c7f65435aef654af04d46d4471bacdd3e7888675ffca2c1a21caf83ba967             3300 main/binary-amd64/Packages
+ 651ce08e43fed6c644bd6780d89bb2efd11a103f5a43b633b2d350d2b60cdba1             1174 main/binary-amd64/Packages.gz
+ 20ade42c4cdfbf33a12d07aac8d452db05a2701999d79c92cf233fa0d6cd3fb1             3300 main/binary-arm64/Packages
+ 2a58e01257818c1f98dc1f2d4676358238215cf0e12145c2f3e1f9f2770717f6             1169 main/binary-arm64/Packages.gz
+SHA512:
+ 333a8152fb8742f0777898d50e39bfec7dc0f1257c4faddc0726fd9bce21b1ab2c72179341193945d5e392c4abe085c900c442135034fb2f2371674a7efc12bd             2401 Release
+ 7b5163c28b5e45b3fcd9f504b4b2c3a6b3a6724d931cecfa27d554e65d15af104cfa2aea6786b691fa8b2cb0db73e7926e885d1de4441952c445c2206849060c             3300 main/binary-amd64/Packages
+ fd0006d72158b24fdd8644858ad11cb0328ff416c9307c8af86441cd0db0991c562baaeb7eb25b9e2d45c179a92233d7f94c4da6ee18856a42ceac30766f4921             1174 main/binary-amd64/Packages.gz
+ ceabbc18cb2cbfd93cde588400a5f8b52b97cd4de2af9cefb127d1b04e9d2d2ab8b4af8ba74194a6f9670cdbe62f6ee2bbf9035c6489a9a27d59d6218c230702             3300 main/binary-arm64/Packages
+ 3e1315f6f710a807afca9947c5d282aacfc1f52c1cdc636b3adb2bf762313193b60746f3f8233418e8ecbaeadea2912b0919bc228fe34b3585c2942f9a98dc00             1169 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQT4uu+DH895KvqCFR3grA4M57B0qQUCay+f7wAKCRDgrA4M57B0
+qTHmAQDIQLwyBiNl0MioNiKXYx/LKZLc7/ozYwsxJeJb4DmEiwEAv9B4BEt/AniH
+kfRB2hC6jSCFeJbaMCDKafMfUQw4OQU=
+=0/TP
+-----END PGP SIGNATURE-----

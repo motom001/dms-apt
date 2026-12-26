@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://apt.ablago.app
+Suites: stabil
+Components: main
+Signed-By: /usr/share/keyrings/ablago.gpg
