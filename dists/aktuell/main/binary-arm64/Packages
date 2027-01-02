@@ -1,0 +1,69 @@
+Package: ablago
+Architecture: arm64
+Version: 0.357.1
+Priority: optional
+Section: web
+Maintainer: Ablago <security@ablago.app>
+Installed-Size: 294568
+Depends: adduser, util-linux (>= 2.36), poppler-utils, qpdf, fontconfig, fonts-liberation, fonts-dejavu-core, libc6 (>= 2.28), libstdc++6, libgcc-s1, libatomic1
+Recommends: postgresql (>= 16)
+Filename: pool/aktuell/a/ablago/ablago_0.357.1_arm64.deb
+Size: 52701064
+MD5sum: be3706ff38d8fb061c60ad758832ea95
+SHA1: cdff779fe171f35d11349fbc4b7015ff5f083786
+SHA256: 1bfee943555740fbde030f6eccaabaad372e438d0691e39f4bbedf1fa6b0b4c9
+SHA512: c9d17eda08428222dea6824029a52605b1a632f0ae8ee868504529be799e4ba730d622bd4ed86f60b61e7b3b0849524ef160f26efec85544084782667fbdb03d
+Homepage: https://ablago.app
+Description: Dokumentenablage für zu Hause und kleine Betriebe
+ Ablago legt Briefe, Rechnungen und Verträge geordnet ab, erinnert an Fristen
+ und findet alles wieder. Läuft als systemd-Dienst mit eigenem Node.js; die
+ Datenbank ist das PostgreSQL dieses Rechners (wahlweise eine eigene).
+ .
+ Weboberfläche nach der Installation unter http://<rechner>:8080
+
+Package: ablago
+Architecture: arm64
+Version: 0.358.0
+Priority: optional
+Section: web
+Maintainer: Ablago <security@ablago.app>
+Installed-Size: 308560
+Depends: adduser, util-linux (>= 2.36), poppler-utils, qpdf, fontconfig, fonts-liberation, fonts-dejavu-core, libc6 (>= 2.28), libstdc++6, libgcc-s1, libatomic1
+Recommends: postgresql (>= 16)
+Filename: pool/aktuell/a/ablago/ablago_0.358.0_arm64.deb
+Size: 52483472
+MD5sum: 6f9b2249bba8074df2c7ce57f240a3f1
+SHA1: db77ffff8e891ff94f5b801e77d25d35dd83e3fa
+SHA256: aabf0ef8d394d74c8c7f54461865f913f984a663b742989bd0365327e2142ebd
+SHA512: 2b8306c6de1314f1f0e47de8e2d7b33d9517c1d00030d0444afa1ae67951593def3f2c4e589a98cb81987ecb70c4ca0bbe959af1abedad90492cb0bb3079d48f
+Homepage: https://ablago.app
+Description: Dokumentenablage für zu Hause und kleine Betriebe
+ Ablago legt Briefe, Rechnungen und Verträge geordnet ab, erinnert an Fristen
+ und findet alles wieder. Läuft als systemd-Dienst mit eigenem Node.js; die
+ Datenbank ist das PostgreSQL dieses Rechners (wahlweise eine eigene).
+ .
+ Weboberfläche nach der Installation unter http://<rechner>:8080
+
+Package: ablago
+Architecture: arm64
+Version: 0.359.0
+Priority: optional
+Section: web
+Maintainer: Ablago <security@ablago.app>
+Installed-Size: 308000
+Depends: adduser, util-linux (>= 2.36), poppler-utils, qpdf, fontconfig, fonts-liberation, fonts-dejavu-core, libc6 (>= 2.28), libstdc++6, libgcc-s1, libatomic1
+Recommends: postgresql (>= 16)
+Filename: pool/aktuell/a/ablago/ablago_0.359.0_arm64.deb
+Size: 52522092
+MD5sum: d141fb9b5fd104e37ef0a851c3813020
+SHA1: 1179c9e948880b71df086873b0962eab4e91a135
+SHA256: e71613af989b134a9e5a8c8b9ec8209f1f14cf86adc51f03f459d6e6dface739
+SHA512: 4f9209cea01d6ae67c7bbd44ac62457a29804c1c760f1239f15d2bd4a3bd8f39a901c1fdf848a66f17e05f38d7d294e3c4b6ad51aca3cae9ca135e529514a756
+Homepage: https://ablago.app
+Description: Dokumentenablage für zu Hause und kleine Betriebe
+ Ablago legt Briefe, Rechnungen und Verträge geordnet ab, erinnert an Fristen
+ und findet alles wieder. Läuft als systemd-Dienst mit eigenem Node.js; die
+ Datenbank ist das PostgreSQL dieses Rechners (wahlweise eine eigene).
+ .
+ Weboberfläche nach der Installation unter http://<rechner>:8080
+
